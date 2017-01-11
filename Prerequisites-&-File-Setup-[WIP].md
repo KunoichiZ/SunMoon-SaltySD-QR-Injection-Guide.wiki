@@ -10,13 +10,14 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 * Sun and Moon v1.1 update downloaded, from that iso site as a CIA, the eShop, or from freeShop (when it gets added)
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
 * These IPS patches (insert link here)
-* The latest version of Asia81's [PackHack aka HackingToolkit3DS](https://github.com/Asia81/HackingToolkit3DS/releases) (download PackEnglishV5.6)
+* The v5.5 & v5.6 of Asia81's [PackHack aka HackingToolkit3DS](https://github.com/Asia81/HackingToolkit3DS/releases) (download PackEnglishV5.6 & PackEnglishV5.5)
 
 ## PC File Setup
 1. On your Desktop, make a folder called `SaltySD Setup`.
 2. Download and extract the IPS Patches zip to your `SaltySD Setup` folder.
-3. Download and extract LunarIPS to your `SaltySD Setup` folder.
-4. Download and extract the HackingToolkit3DS zip to your `SaltySD Setup` folder. Navigate to `PackEnglishV5.6/PackEnglishV5.6/PackHack`. Launch SetupUS.exe and let it install.
+3. Download and extract LunarIPS to your `SaltySD Setup` folder. 
+4. Download and extract the HackingToolkit3DS v5.5 zip to your `SaltySD Setup` folder. Navigate to `PackEnglishV5.5/PackEnglishV5.6/PackHack`. Launch SetupUS.exe and let it install.
+5. Download and extract the HackingToolkit3DS v5.6 zip to your `SaltySD Setup` folder. Overwrite any files.
 
 ## SD Card File Setup
 1. Download the latest version of Luma3DS, extract it, and move it to your SD card's root, overwriting your existing file.
