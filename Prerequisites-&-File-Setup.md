@@ -24,7 +24,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 3. Inside of your luma folder, make a folder called code_sections.
 4. Download and extract the latest version of Decrypt9 to your computer. Move the .bin file to your `/luma/payloads/` folder. Rename that .bin file to x_Dec9.bin.
 5. If you downloaded the v1.1 update CIA from that iso site, move the .cia to your `/files9/D9Game` folder. If you do not have a `files9` folder or a `D9Game` folder, make one.
-6. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable region/language emu. and ext. .code' is enabled [enabled looks like this: (x)]
+6. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable region/language emu. and ext. .code` is enabled [enabled looks like this: (x)]
 7. If you downloaded the update CIA from that iso site, install it with FBI. If you have access to the eShop or freeShop, download the update for which game you have.
 
 After you have everything setup, go to the [Decryption](https://github.com/KunoichiZ/SunMoon-SaltySD-Guide/wiki/Decryption) page.
