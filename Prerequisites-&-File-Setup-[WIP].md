@@ -1,4 +1,4 @@
-# Prerequisites [WIP]
+# Prerequisites & File Setup [WIP]
 
 This was done on a Surface 3 running Windows 10. I cannot provide support for OS X or Linux computers, sorry.
 
