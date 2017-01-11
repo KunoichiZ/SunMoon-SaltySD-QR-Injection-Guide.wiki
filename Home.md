@@ -1,0 +1,5 @@
+Welcome to the sunmoon-saltysd-guide wiki!
+
+This is a guide meant to walk people through the process of setting up SaltySD for Sun and Moon v1.1. This will even walk you through setting up ScireM's [SunMoon Patches](https://github.com/SciresM/SunMoonPatches), allowing you to have no outlines and use QR injections to inject Pokemon.
+
+To get started, go to the Prerequisites page. 
