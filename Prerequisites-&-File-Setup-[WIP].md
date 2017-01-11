@@ -27,4 +27,6 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 6. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable region/language emu. and ext. .code` is enabled [enabled looks like this: (x)]
 7. If you downloaded the update CIA from that iso site, install it with FBI. If you have access to the eShop or freeShop, download the update for which game you have.
 
+***
+
 After you have everything setup, go to the [Decryption and Extraction](https://github.com/KunoichiZ/SunMoon-SaltySD-Guide/wiki/Decryption-and-Extraction-%5BWIP%5D) page.
