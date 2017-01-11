@@ -4,8 +4,10 @@
 * LunarIPS
 * The IPS Patches zip
 
+
 ## What you will need from the [Decryption & Extraction](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Decryption-and-Extraction-%5BWIP%5D) page:
 * The decompressed code.bin from the v1.1 update
+
 
 ## An Overview of [SciresM's SunMoon Patches](https://github.com/SciresM/SunMoonPatches)
 From SciresM's [SMPatcher GitHub releases](???) page:
@@ -23,6 +25,8 @@ From SciresM's [SMPatcher GitHub releases](???) page:
 
 ## Applying SunMoon Patches
 
+
 ## Applying SaltySD Patch
+
 
 ## Applying Both Patches
