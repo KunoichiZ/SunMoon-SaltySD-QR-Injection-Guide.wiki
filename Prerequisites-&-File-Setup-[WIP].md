@@ -10,7 +10,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 * Sun and Moon v1.1 update downloaded, from that iso site as a CIA, the eShop, or from freeShop (when it gets added)
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
 * [These IPS patches](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/IPS%20Patches.zip)
-* The v5.7 Asia81's [PackHack aka HackingToolkit3DS](https://github.com/Asia81/HackingToolkit3DS/releases)
+* The latest version of Asia81's [PackHack aka HackingToolkit3DS](https://github.com/Asia81/HackingToolkit3DS/releases)
 
 ## PC File Setup
 1. On your Desktop, make a folder called `SaltySD Setup`.
