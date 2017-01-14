@@ -21,7 +21,7 @@ From SciresM's [SMPatcher GitHub releases](???) page:
 
 * If you do not want to set up the SaltySD patch, please go to the [Applying SunMoon Patches](https://github.com/KunoichiZ/SunMoon-SaltySD-Guide/wiki/_new#applying-sunmoon-patches) section.
 * If you do not want to set up the SunMoon Patches, please go the [Applying SaltySD Patch](https://github.com/KunoichiZ/SunMoon-SaltySD-Guide/wiki/_new#applying-saltysd-patch) section. 
-* If you want to set up both SunMoon Patches and SaltySD, go to the [Applying Both Patches]https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Applying-the-Patches-%5BWIP%5D/_edit#applying-both-patches) section. 
+* If you want to set up both SunMoon Patches and SaltySD, go to the [Applying Both Patches](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Applying-the-Patches-%5BWIP%5D/_edit#applying-both-patches) section. 
 
 ## Applying SunMoon Patches
 
