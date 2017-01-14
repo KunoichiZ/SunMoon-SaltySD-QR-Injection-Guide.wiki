@@ -16,7 +16,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 1. On your Desktop, make a folder called `SaltySD Setup`.
 2. Download and extract the IPS Patches zip to your `SaltySD Setup` folder.
 3. Download and extract LunarIPS to your `SaltySD Setup` folder. 
-4. Download and extract the HackingToolkit3DS v5.5 zip to your `SaltySD Setup` folder. Navigate to `PackEnglishV5.5/PackEnglishV5.6/PackHack`. Launch SetupUS.exe and let it install.
+4. Download and extract the HackingToolkit3DS v5.5 zip to your `SaltySD Setup` folder. Navigate to `PackEnglishV5.5/PackEnglishV5.5/PackHack`. Launch SetupUS.exe and let it install.
 5. Download and extract the HackingToolkit3DS v5.6 zip to your `SaltySD Setup` folder. Overwrite any files.
 
 ## SD Card File Setup
