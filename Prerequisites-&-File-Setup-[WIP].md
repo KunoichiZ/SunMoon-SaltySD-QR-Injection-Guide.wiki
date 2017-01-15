@@ -4,8 +4,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 
 ## Items you will need
 * 3DS with custom firmware (preferably A9LH). If you don't have this, please follow [Plailect's arm9loaderhax guide](http://3ds.guide/).
-* The latest version of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) (at the time of writing this, v6.6 was the latest and the repo was hacked, so the download link doesn't work) [will provide my own arm9loaderhax.bin file soon]
-* The latest version of [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases)
+* [arm9loaderhax.bin](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/arm9loaderhax.bin) (This is my arm9loaderhax.bin from my SD card. I'd link to the Luma3DS Github, but the repo was recently hacked and the downloads aren't working again yet)
 * A CIA of Pokemon Sun or Moon (can be found on that iso site). We will use this to find the file names of what we want to replace.
 * Sun and Moon v1.1 update downloaded, from that iso site as a CIA, the eShop, or from freeShop (when it gets added)
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
