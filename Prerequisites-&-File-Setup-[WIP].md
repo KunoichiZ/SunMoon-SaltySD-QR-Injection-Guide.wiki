@@ -10,7 +10,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
 * [These IPS patches](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/IPS%20Patches.zip)
 * The latest version of Asia81's [PackHack aka HackingToolkit3DS](https://github.com/Asia81/HackingToolkit3DS/releases)
-* The latest version of d0k3's [GodMode9](???)
+* The latest version of d0k3's [GodMode9](https://github.com/d0k3/GodMode9/releases)
 
 ## PC File Setup
 1. On your Desktop, make a folder called `SaltySD Setup`.
