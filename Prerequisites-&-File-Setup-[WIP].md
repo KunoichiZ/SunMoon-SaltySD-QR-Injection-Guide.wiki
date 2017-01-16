@@ -10,6 +10,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
 * [These IPS patches](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/IPS%20Patches.zip)
 * The latest version of Asia81's [PackHack aka HackingToolkit3DS](https://github.com/Asia81/HackingToolkit3DS/releases)
+* The latest version of d0k3's [GodMode9](???)
 
 ## PC File Setup
 1. On your Desktop, make a folder called `SaltySD Setup`.
@@ -22,7 +23,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 1. Download the latest version of Luma3DS, extract it, and move it to your SD card's root, overwriting your existing file.
 2. On your SD card's root, make a folder called `saltysd`. Inside of that folder, make a folder called `SunMoon`.
 3. Inside of your luma folder, make a folder called code_sections.
-4. Download and extract the latest version of Decrypt9 to your computer. Move the .bin file to your `/luma/payloads/` folder. Rename that .bin file to x_Dec9.bin.
+4. Download and extract the latest version of Decrypt9/GodMode9 to your computer. Move the .bin file to your `/luma/payloads/` folder. Rename that .bin file to x_Dec9.bin/left_GodMode9.
 5. If you downloaded the v1.1 update CIA from that iso site, move the .cia to your `/files9/D9Game` folder. If you do not have a `files9` folder or a `D9Game` folder, make one.
 6. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable region/language emu. and ext. .code` is enabled [enabled looks like this: (x)]
 7. If you downloaded the update CIA from that iso site, install it with FBI. If you have access to the eShop or freeShop, download the update for which game you have.
