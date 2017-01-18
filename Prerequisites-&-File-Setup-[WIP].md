@@ -30,4 +30,4 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 
 ***
 
-After you have everything setup, go to the [Decryption and Extraction](https://github.com/KunoichiZ/SunMoon-SaltySD-Guide/wiki/Decryption-and-Extraction-%5BWIP%5D) page.
+After you have everything setup, go to the [Using GodMode9](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Using-GodMode9-%5BWIP%5D) page.
