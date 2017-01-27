@@ -4,7 +4,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 
 ## Items you will need
 * 3DS with custom firmware (preferably A9LH). If you don't have this, please follow [Plailect's arm9loaderhax guide](http://3ds.guide/).
-* [arm9loaderhax.bin](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/arm9loaderhax.bin) (This is my arm9loaderhax.bin from my SD card. I'd link to the Luma3DS Github, but the repo was recently hacked and the downloads aren't working again yet)
+* The latest release of AuroraWright's (Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
 * A CIA of Pokemon Sun or Moon (can be found on that iso site). We will use this to find the file names of what we want to replace.
 * Sun and Moon v1.1 update downloaded, from that iso site as a CIA, the eShop, or from freeShop (when it gets added)
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
@@ -20,7 +20,7 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 5. Open HackingToolkit3DS.exe.
 
 ## SD Card File Setup
-1. Download the latest version of Luma3DS, extract it, and move it to your SD card's root, overwriting your existing file.
+1. Download the latest version of Luma3DS, extract it, and move arm9loaderhax.bin to your SD card's root, overwriting your existing file.
 2. On your SD card's root, make a folder called `saltysd`. Inside of that folder, make a folder called `SunMoon`.
 3. Inside of your luma folder, make a folder called code_sections.
 4. Download and extract the latest version of Decrypt9/GodMode9 to your computer. Move the .bin file to your `/luma/payloads/` folder. Rename that .bin file to x_Dec9.bin/left_GodMode9.
