@@ -22,11 +22,14 @@ From SciresM's [SMPatcher GitHub releases](???) page:
 * Enables one to scan the same QR multiple times.
 * Optionally, disable outlines from being drawn.
 
-***
+## Applying the Patches
+If you are using the latest stable version of Luma3DS and:
+* only want SaltySD, go to [this section]() or 
+* you only want the QR injection, go to [this section]().
 
-* If you installed the latest version of Luma3DS, please go to the following section.
-* If you installed the latest nightly version of Luma3DS and only want SaltySD, please go to [this section]().
-* If you only want the QR Injection guide, please go to [this section]().
+If you are using the latest nightly version of Luma3DS and:
+* you only want SaltySD, go to [this section() or
+* you only want the QR injection, go to [this section]().
 
 ***
 
