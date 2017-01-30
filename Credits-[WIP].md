@@ -8,4 +8,4 @@ This tutorial wouldn't have been possible without several people:
 * Ericjwg for making the Batch Tool
 * [jojo3810 on reddit](https://www.reddit.com/r/3dshacks/comments/5navmi/smpatcher_qr_injection_patches_has_been_updated/dca4s1j/) for their GodMode9 tutorial
 * FuSoYa for [LunarIPS](http://fusoya.eludevisibility.org/lips/)
-* For making it possible for me to test this, [Plailect](https://github.com/Plailect) for his [arm9loaderhax](http://3ds.guide) guide and [AuroraWright](https://github.com/AuroraWright) for arm9loaderhax and Luma3DS
+* For making it possible for me to test this, [Plailect](https://github.com/Plailect) for his [arm9loaderhax](http://3ds.guide) guide, [AuroraWright](https://github.com/AuroraWright) for arm9loaderhax and Luma3DS, and [astronautlevel2](https://github.com/astronautlevel2) for their nightly version of Luma3DS
