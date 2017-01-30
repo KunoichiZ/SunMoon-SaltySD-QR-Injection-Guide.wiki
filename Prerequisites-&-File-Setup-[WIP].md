@@ -23,16 +23,17 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 1. Download the latest version of Luma3DS (either stable release or nightly), extract it, and move arm9loaderhax.bin to your SD card's root, overwriting your existing file.
 2. Download and extract the latest version of GodMode9 to your computer. Move the GodMode9.bin file to your `luma/payloads/` folder. Rename that .bin file to `left_GodMode9.bin`.
 3. If you downloaded the v1.1 update CIA from that iso site, move the .cia to your SD card.
-4. If you want to install SaltySD, follow the next step. If you want to install only the QR Injection patch, go to step [this section](???) (if you installed the latest stable version of Luma3DS) or [this section](???) (if you installed the latest nightly version of Luma3DS)
-5. On the root of your SD card, make a folder called `saltysd`. Inside of that folder make a folder called `SunMoon`, inside of that folder make a folder called `data`, and inside of that folder make a folder called `sound`. Your overall folder structure should be `SD://saltysd/SunMoon/data/sound`.
+4. Find the .ips patch you want to use.
+4. **Only do this step if you want to install SaltySD**: On the root of your SD card, make a folder called `saltysd`. Inside of that folder make a folder called `SunMoon`, inside of that folder make a folder called `data`, and inside of that folder make a folder called `sound`. Your overall folder structure should be `SD://saltysd/SunMoon/data/sound`.
+5. Go to next section if you installed the latest stable version of Luma3DS or [this section](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Prerequisites-&-File-Setup-%5BWIP%5D#if-you-installed-the-latest-nightly-version-of-luma3ds) (if you installed the latest nightly version of Luma3DS)
 
 ### If you installed the latest stable version of Luma3DS
 1. Inside of your 'luma' folder, make a folder called `code_sections`.
 2. Make sure that you have the 1.1 update installed.
-3. Go to the [Using GodMode9](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Using-GodMode9-%5BWIP%5D) page to go to the next part of the guide..
+3. Go to the [Using GodMode9](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Using-GodMode9-%5BWIP%5D) page to go to the next part of the guide.
 
 ### If you installed the latest nightly version of Luma3DS
 1. Inside of your 'luma' folder, make a folder called `titles`. Inside of that folder make a folder with the name as the title ID of either Sun (`0004000000164800`) or Moon (`0004000000175E00`).
 2. Rename the .ips patch you choose to `code.ips` if it is not named that already. If you get the .ips from the Sun folder, move it to the `0004000000164800` folder. If you use the .ips from the Moon folder, move it to the `0004000000175E00` folder.
 3. Make sure that you have the 1.1 update installed.
-4. Go to [this page]() to finish the rest of the guide.
+4. Go to [this page](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Applying-the-Patches-%5BWIP%5D#applying-the-patches) to finish the rest of the guide.
