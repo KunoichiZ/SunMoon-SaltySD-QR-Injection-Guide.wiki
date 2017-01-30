@@ -4,8 +4,8 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 
 ## Items you will need
 * 3DS with custom firmware (preferably A9LH). If you don't have this, please follow [Plailect's arm9loaderhax guide](http://3ds.guide/).
-* The latest release of AuroraWright's (Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-* A CIA of Pokemon Sun or Moon (can be found on that iso site). We will use this to find the file names of what we want to replace.
+* The latest release of AuroraWright's [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) or the [latest nightly version](https://astronautlevel2.github.io/Luma3DS/) of Luma3DS by AstronautLevel2
+* A CIA or Cartridge version of Pokemon Sun or Moon
 * Sun and Moon v1.1 update downloaded onto your 3DS, from that iso site as a CIA, the regular eShop, or from freeShop (when it gets added)
 * [LunarIPS](http://fusoya.eludevisibility.org/lips/)
 * [These IPS patches](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/IPS%20Patches.zip)
@@ -22,12 +22,18 @@ This was done on a Surface 3 running Windows 10. I cannot provide support for OS
 ## SD Card File Setup
 1. Download the latest version of Luma3DS, extract it, and move arm9loaderhax.bin to your SD card's root, overwriting your existing file.
 2. On your SD card's root, make a folder called `saltysd`. Inside of that folder, make a folder called `SunMoon`.
-3. Inside of your luma folder, make a folder called code_sections.
-4. Download and extract the latest version of GodMode9 to your computer. Move the .bin file to your `/luma/payloads/` folder. Rename that .bin file to x_Dec9.bin/left_GodMode9.
-5. If you downloaded the v1.1 update CIA from that iso site, move the .cia to your `/files9/D9Game` folder. If you do not have a `files9` folder or a `D9Game` folder, make one.
-6. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable region/language emu. and ext. .code` is enabled [enabled looks like this: (x)]
-7. If you downloaded the update CIA from that iso site, install it with FBI. If you have access to the eShop or freeShop, download the update for which game you have.
+3. Download and extract the latest version of GodMode9 to your computer. Move the .bin file to your `/luma/payloads/` folder. Rename that .bin file to left_GodMode9.
+4. If you downloaded the v1.1 update CIA from that iso site, move the .cia to your SD card.
 
-***
+### If you installed the latest version of Luma3DS
+1. Inside of your 'luma' folder, make a folder called `code_sections`.
+2. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable region/language emu. and ext. .code` is enabled [enabled looks like this: (x)]
+3. Make sure that you have the 1.1 update installed.
+4. Go to the [Using GodMode9](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Using-GodMode9-%5BWIP%5D) page to go to the next part of the guide..
 
-After you have everything setup, go to the [Using GodMode9](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/wiki/Using-GodMode9-%5BWIP%5D) page.
+### If you installed the latest nightly version of Luma3DS
+1. Inside of your 'luma' folder, make a folder called `titles`. Inside of that folder make a folder with the name as the title ID of either Sun (`0004000000164800`) or Moon (`0004000000175E00`).
+2. Rename the .ips patch you choose to `code.ips` if it is not named that already. If you get the .ips from the Sun folder, move it to the `0004000000164800` folder. If you use the .ips from the Moon folder, move it to the `0004000000175E00` folder.
+3. Put your SD card back into your 3DS, press and hold the Select button to boot into your Luma3DS configuration, and make sure that `Enable game patching` is enabled [enabled looks like this: (x)]
+4.  Make sure that you have the 1.1 update installed.
+5. Go to [this page](???) to finish the rest of the guide.
