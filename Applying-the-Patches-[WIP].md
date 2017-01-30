@@ -93,8 +93,10 @@ If you are using the latest nightly version of Luma3DS and:
 2. Start Pokemon Sun or Moon and start your save file.
 3. Make sure that you do not have a Pokemon in Box 1, Slot 1 of your PC.
 4. Press X to bring up the menu, tap the arrow to move the menu over a page, and select QR Scanner.  
-5. Open [this link](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/bulbasaur%20test%20qr%20code.png) in a new tab to bring up a test QR code. Hold down the R button on your 3DS to scan the QR code.
+5. Hold down the R button on your 3DS to scan the QR code below.
 6. If all goes well, you should have a Female Bulbasaur in Box 1, Slot 1 of your PC (This Bulbasaur is just a test and should not be traded or used online).
+
+![Female Bulbasaur test QR code](https://github.com/KunoichiZ/SunMoon-SaltySD-QR-Injection-Guide/blob/master/bulbasaur%20test%20qr%20code.png)
 
 ***
 
